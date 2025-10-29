@@ -1,0 +1,45 @@
+# Build directories
+build/
+bin/
+obj/
+
+# Executables
+*.exe
+*.out
+*.app
+raylib_game
+
+# Object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build/Makefile
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug files
+*.dSYM/
+*.su
+*.pdb
+*.ilk
+
+# Logs
+*.log
